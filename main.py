@@ -15,7 +15,7 @@ ADV=(3,1,3,5,8,12,17,25)
 PM=[ADV[r]+(3 if 1<f<6 else 0)+(2 if f in (3,4) else 0) for r,f in SQ]
 PK=[(min(f,7-f)+min(r,7-r))*3 for r,f in SQ]
 V=[[100+x for x in PM],[190+x for x in PK],[-100-PM[IX(7-SQ[i][0],7-SQ[i][1])] for i in range(32)],[-190-x for x in PK]]
-MV=(100,190,-100,-190);DR=((0,1),(2,3));ALL=(0,1,2,3);MT=100000;BG=3500
+MV=(100,190,-100,-190);DR=((0,1),(2,3));ALL=(0,1,2,3);MT=100000;BG=14000
 def G(B,sd):
  mm,mk=B[2*sd],B[2*sd+1];en=B[2-2*sd]|B[3-2*sd];occ=mm|mk|en;out=[];far=7-7*sd
  def dfs(sq,occ,en,path,cap,king,j):
